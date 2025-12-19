@@ -1,0 +1,135 @@
+*{
+    padding: 0;
+    margin:0 ;
+    box-sizing: border-box;
+}
+img{
+    display: block;
+    width: 100%;
+}
+a{
+    text-decoration: none;
+}
+body{
+    font-family: sans-serif;
+}
+.hero{
+    position: relative;
+    background: url(imgs/bg.png);
+    height: 100vh;
+    width: 100%;
+    background-size: cover;
+    background-position: center;
+}
+header{
+    position: absolute;
+top: 20px;
+left: 0;
+right: 0;
+z-index: 100;
+}
+header nav{
+    width: 85%;
+    max-width: 1400px;
+    margin: 0 auto;
+    background: #ffffff1a;
+    backdrop-filter: blur(10px)  ;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 12px 20px;
+    border-radius: 10px;
+}
+header nav .logo{
+    width: 60px;
+}
+header nav .linkes{
+    display: flex;
+    gap: 40px;
+}
+header nav .linkes a{
+    color: #fff ;
+    font-size: 14px;
+    transition: 0.3s;
+}
+header nav .linkes a.active,
+header nav .linkes a:hover{
+    color: #1D1F25;
+}
+.btn{
+    padding: 10px 25px;
+    color: #fff;
+    background: black;
+    border-radius: 30px;
+    transition: 0.3s;
+}
+.btn:hover{
+    scale: 1.1;
+}
+
+
+
+
+
+.container{
+    max-width: 1400px;
+    width: 85%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    margin: auto;
+}
+.container .contant{
+    width: 50%;
+}
+.container .div_img{
+    position: relative;
+    width: 50%;
+    
+}
+.container .div_img .blob{
+    position: absolute;
+    z-index: 1;
+    width: 110%;
+    left: 0;
+    top: 50%;
+    transform: translateY(-50%);
+}
+.container .div_img .controller{
+    position: relative;
+    z-index: 10;
+    rotate: -20deg;
+}
+
+.container .contant{
+
+}
+.container .contant h2{
+    font-size: 100px;
+    color: #fff;
+    line-height: 1;
+}
+.container .contant h3{
+    font-size: 73px;
+    color: black;
+    margin-bottom: 20px;
+    line-height: 1;
+}
+.container .contant p{
+    color: #e4e2e2;
+    line-height: 1.5;
+    width: 85%;
+    margin-bottom: 25px;
+}
+.btns{
+    display: flex;
+    gap: 30px;
+
+}
+.btn2{
+    background: #fff;
+    color: black;
+}
+.container .contant .btn{
+    font-size: 18px;
+}
