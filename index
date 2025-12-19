@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+
+<body>
+  
+
+<section class="hero">
+
+    <header>
+        <nav>
+        <a href="#" class="logo"><img src="imgs/logo.png" alt="#"></a>
+
+
+            <div class="linkes">
+                <a  class="active" href="#">Home</a>
+                <a href="">About</a>
+                <a href="">Shop</a>
+                <a href="">Prices</a>
+                <a href="">contact</a>
+            </div>
+
+
+            <a class="btn" href="#">Sing up</a>
+        </nav>
+    </header>
+    <div class="container">
+        <div class="contant">
+
+<h2>JOYstick</h2>
+<h3>Doualshock</h3>
+<p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Doloribus dolorem doloremque voluptate nostrum dolore modi nulla fugiat pariatur deserunt dolor.</p>
+<div class="btns">
+    <a href="#" class="btn">Buy</a>
+    <a href="#" class="btn btn2">More</a>
+</div>
+
+        </div>
+        <div class="div_img">
+            <img class="blob" src="imgs/blob.png" alt="">
+            <img class="controller"  src="imgs/controller.png" alt="">
+
+        </div>
+    </div>
+</section>
+
+
+</body>
+</html>
